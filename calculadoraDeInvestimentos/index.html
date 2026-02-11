@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/calculadoraDeInvestimentos/src/style.css" />
+    <title>calculadora de investimentos</title>
+  </head>
+  <body class="grid grid-cols-3 grid-rows-2 h-dvh text-[#fff]">
+    <aside class="row-span-2 bg-indigo-500 p-8 flex flex-col justify-around">
+      <h1 class="text-2xl">Calculadora de Investimentos</h1>
+      <form action="" class="text-lg">
+        <label for="" class="mb-6">Investimento inicial</label>
+        <div class="flex mb-4 text-gray-900">
+          <input
+            disabled
+            class="bg-indigo-300 w-2/10 place-items-center px-2 py-0.5 rounded-l-lg"
+            type="text"
+            value="R$"
+          />
+          <input
+            class="bg-indigo-50 w-8/10 focus:ring-2 focus:ring-inset focus:outline-none px-2 py-0.5 rounded-r-lg"
+            type="text"
+            placeholder="0.00"
+          />
+        </div>
+
+        <label for="">Aportes adicionais</label>
+        <div class="flex mb-4 text-gray-900">
+          <input
+            disabled
+            class="bg-indigo-300 w-2/10 place-items-center px-2 py-0.5 rounded-l-lg"
+            type="text"
+            value="R$"
+          />
+          <input
+            class="bg-indigo-50 w-8/10 focus:ring-2 focus:ring-inset focus:outline-none px-2 py-0.5 rounded-r-lg"
+            type="text"
+            placeholder="0.00"
+          />
+        </div>
+
+        <label for="">Prazo</label>
+        <div class="flex mb-4 text-gray-900">
+          <input
+            class="bg-indigo-50 w-7/10 focus:ring-2 focus:ring-inset focus:outline-none px-2 py-0.5 rounded-l-lg border-r-2 border-indigo-500"
+            type="text"
+            placeholder="0"
+          />
+          <select
+            name=""
+            id=""
+            class="bg-indigo-50 w-3/10 text-center px-2 py-0.5 rounded-r-lg focus:ring-2 focus:ring-inset focus:outline-none"
+          >
+            <option value="monthly">Mensal</option>
+            <option value="yearly">Anual</option>
+          </select>
+        </div>
+
+        <label for="">Rentabilidade</label>
+        <div class="flex mb-4 text-gray-900">
+          <input
+            disabled
+            class="bg-indigo-300 w-2/10 place-items-center px-2 py-0.5 rounded-l-lg"
+            type="text"
+            value="%"
+          />
+          <input
+            class="bg-indigo-50 w-1/2 focus:ring-2 focus:ring-inset focus:outline-none px-2 py-0.5 border-r-2 border-indigo-500"
+            type="text"
+            placeholder="0.00"
+          />
+          <select
+            name=""
+            id=""
+            class="bg-indigo-50 w-3/10 text-center px-2 py-0.5 rounded-r-lg focus:ring-2 focus:ring-inset focus:outline-none"
+          >
+            <option value="monthly" class="focus:bg-indigo-950">Mensal</option>
+            <option value="yearly">Anual</option>
+          </select>
+        </div>
+
+        <label for="">Impostos sobre lucro</label>
+        <div class="flex mb-4 text-gray-900">
+          <input
+            disabled
+            class="bg-indigo-300 w-2/10 place-items-center px-2 py-0.5 rounded-l-lg"
+            type="text"
+            value="%"
+          />
+          <input
+            class="bg-indigo-50 w-8/10 focus:ring-2 focus:ring-inset focus:outline-none px-2 py-0.5 rounded-r-lg"
+            type="text"
+            placeholder="0.00"
+          />
+        </div>
+      </form>
+      <div class="flex justify-center gap-4">
+        <button
+          id="btn-calc"
+          class="bg-indigo-800 px-7 py-2 text-lg rounded-lg shadow-xl hover:bg-indigo-900 cursor-pointer font-semibold"
+        >
+          Calcular
+        </button>
+        <button
+          id="btn-clean"
+          class="bg-indigo-500 px-7 py-2 text-lg rounded-lg shadow-xl hover:bg-indigo-600 cursor-pointer font-semibold"
+        >
+          Limpar
+        </button>
+      </div>
+    </aside>
+    <main class="col-span-2 row-span-2"></main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
