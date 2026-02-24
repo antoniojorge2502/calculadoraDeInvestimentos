@@ -2,7 +2,7 @@
 
 @layer utilities {
   .error {
-    @apply border-2;
+    @apply border-[2.5px];
     @apply rounded-[11px];
     @apply border-red-600;
   }

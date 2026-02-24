@@ -128,7 +128,18 @@
         </div>
       </form>
     </aside>
-    <main class="col-span-2 row-span-2"></main>
+    <main class="col-span-2 row-span-2 h-full">
+      <section class="h-full">
+        <div class="h-[40%] flex flex-col items-center p-6">
+          <p class="text-slate-950 text-xl font-semibold">Resultado</p>
+          <canvas id="myChart"></canvas>
+        </div>
+        <div class="h-[55%] flex flex-col items-center p-6">
+          <p class="text-slate-950 text-xl font-semibold">Progresso</p>
+          <canvas id="myChart2"></canvas>
+        </div>
+      </section>
+    </main>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
